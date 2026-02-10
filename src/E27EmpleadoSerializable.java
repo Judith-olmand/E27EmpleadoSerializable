@@ -16,7 +16,14 @@ public class E27EmpleadoSerializable{
         empleados.add(new Empleado("Juan", 135, 1399.85));
 
         CrearFichero.crearFichero(empleados);
-        LeerFichero.leerFichero();
 
+        Set<Empleado> empleados2 = new HashSet<>();
+        empleados2 = LeerFichero.leerFichero();
+
+        for (Empleado empleado : empleados2) {
+            System.out.println("Nombre: " + empleado.getNombre() );
+            System.out.println("        Id: " + empleado.getId() );
+            System.out.println("                Salario: " + empleado.getSalario() + "€");
+        }
     }
 }
