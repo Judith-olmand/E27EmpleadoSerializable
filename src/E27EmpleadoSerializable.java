@@ -1,13 +1,22 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+import java.util.HashSet;
+import java.util.Set;
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+public class E27EmpleadoSerializable{
+    public static void main(String[] args){
+        Set<Empleado> empleados = new HashSet<>();
+
+        empleados.add(new Empleado("Juan", 135, 1399.85));
+        empleados.add(new Empleado("Elena", 136, 2450.00));
+        empleados.add(new Empleado("Marcos", 137, 1820.50));
+        empleados.add(new Empleado("Sofía", 138, 3100.25));
+        empleados.add(new Empleado("Ricardo", 139, 1250.00));
+        empleados.add(new Empleado("Lucía", 140, 2100.75));
+        empleados.add(new Empleado("Andrés", 141, 1580.40));
+        empleados.add(new Empleado("Valeria", 142, 2890.15));
+        empleados.add(new Empleado("Juan", 135, 1399.85));
+
+        CrearFichero.crearFichero(empleados);
+        LeerFichero.leerFichero();
+
+    }
 }
