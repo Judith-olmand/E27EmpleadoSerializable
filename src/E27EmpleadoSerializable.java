@@ -6,6 +6,7 @@ public class E27EmpleadoSerializable{
         Set<Empleado> empleados = new HashSet<>();
 
         empleados.add(new Empleado("Juan", 135, 1399.85));
+        //USO DE GEMINI
         empleados.add(new Empleado("Elena", 136, 2450.00));
         empleados.add(new Empleado("Marcos", 137, 1820.50));
         empleados.add(new Empleado("Sofía", 138, 3100.25));
